@@ -1,8 +1,8 @@
 # Agent Browser
 
-[![Agent Browser](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%401x.png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=web_api_waitinglist&groupid=877)
+[![Agent Browser](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%401x.png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877)
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -26,7 +26,7 @@
 - [Learn More](#learn-more)
 - [Contact Us](#contact-us)
 
-Welcome to the official repository overview for Oxylabs' [Agent Browser](https://oxylabs.io/products/agent-browser). This guide provides a technical overview of how agent Browser works, its key features, some common use cases, and how to use it to optimize your web scraping infrastructure.
+Welcome to the official repository overview for Oxylabs' [Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877). This guide provides a technical overview of how agent Browser works, its key features, some common use cases, and how to use it to optimize your web scraping infrastructure.
 
 ## What is Agent Browser?
 Agent Browser is a cloud-based solution from Oxylabs that lets you run and control remote browser sessions without the complexity of managing them locally or on your own infrastructure. It provides a seamless way to execute browser-based automation, testing, and web scraping without dealing with browser setup, resource constraints, or detection challenges.
@@ -160,11 +160,11 @@ Oxylabs offers three distinct scraping products, each designed for different use
 | **Billing** | Per successful result | Per successful request traffic | Per traffic (GB) used |
 
 ### When to choose each:
-- **[Web Scraper API](https://oxylabs.io/products/scraper-api/web) –** you want structured, ready-to-use data with a single API call. Best for e-commerce, search, and common targets.
-- **[Web Unblocker](https://oxylabs.io/products/web-unblocker) –** you have an existing scraping pipeline and need a drop-in proxy replacement that handles unblocking automatically.
-- **[Agent Browser](https://oxylabs.io/products/agent-browser) –** you need full browser control for JavaScript-heavy sites, complex interactions, AI-driven automation, or when you need to interact with dynamic page elements (clicks, form fills, scrolling).
+- **[Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) –** you want structured, ready-to-use data with a single API call. Best for e-commerce, search, and common targets.
+- **[Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) –** you have an existing scraping pipeline and need a drop-in proxy replacement that handles unblocking automatically.
+- **[Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) –** you need full browser control for JavaScript-heavy sites, complex interactions, AI-driven automation, or when you need to interact with dynamic page elements (clicks, form fills, scrolling).
 
-[![Oxylabs promo code](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%402x.png)](https://oxylabs.io/web-api-early-access?utm_source=github&utm_medium=referral&utm_content=web_api_waitinglist&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%402x.png)](https://oxylabs.io/web-api-early-access?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877)
 
 ## Common Use Cases 
 Agent Browser is the right choice when your task requires real browser interaction rather than simple HTTP requests. Common scenarios include:
@@ -187,7 +187,7 @@ To keep your usage efficient and your costs predictable, follow the traffic opti
 
 ## Learn more
 For detailed configuration, advanced usage, and multi-language code examples, check these official pages:
-- [Get started with Agent Browser](https://oxylabs.io/products/agent-browser)
+- [Get started with Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
 - [Agent Browser documentation](https://developers.oxylabs.io/products/agent-browser)
 - [Troubleshooting guide](https://developers.oxylabs.io/products/agent-browser/troubleshooting-guide)
 
