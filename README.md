@@ -3,7 +3,7 @@
 [![Agent Browser](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%401x.png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -35,8 +35,8 @@ Unlike running a local agent browser instance (such as a self-managed Puppeteer 
 
 ## Browser Environments
 Agent Browser offers two specialized browser environments:
-- [Chrome-based browser](https://developers.oxylabs.io/products/agent-browser) (`hb.oxylabs.io`) – high-performance remote browsers with advanced stealth running on dedicated servers with integrated proxies.
-- [Firefox-based browser (Legacy)](https://developers.oxylabs.io/products/agent-browser) (`hb.oxylabs.io`) – Firefox implementation with built-in anti-detection features and proxy integration. (_**Note:** this environment will be deprecated soon._)
+- [Chrome-based browser](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) (`hb.oxylabs.io`) – high-performance remote browsers with advanced stealth running on dedicated servers with integrated proxies.
+- [Firefox-based browser (Legacy)](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) (`hb.oxylabs.io`) – Firefox implementation with built-in anti-detection features and proxy integration. (_**Note:** this environment will be deprecated soon._)
 
 It works with any library that supports the [Chrome DevTools Protocol (CDP)](https://developer.chrome.com/docs/devtools), including:
 - [Playwright](https://pypi.org/project/playwright/) (for Firefox, supported Playwright versions are 1.51 and 1.56)
@@ -57,7 +57,7 @@ The browser extension sends messages to the `window` object that your script can
 | `oxylabs-captcha-solve-error` | The auto-solver failed to bypass the CAPTCHA. |
 
 You subscribe to these events before navigation, then pause your automation until the CAPTCHA is resolved. CAPTCHA solving typically takes up to 30 seconds, depending on the type and complexity. 
-For more information about how to handle CAPTCHA events, see our [documentation](https://developers.oxylabs.io/products/agent-browser/captcha-handling).
+For more information about how to handle CAPTCHA events, see our [documentation](https://developers.oxylabs.io/products/agent-browser/captcha-handling?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 ### Dynamic CAPTCHA Solving
 Some websites display CAPTCHAs not on page load but at later stages – for example, after clicking a submit button or during a specific user interaction. Agent Browser lets you trigger CAPTCHA detection and solving manually at any point during your session.
@@ -70,7 +70,7 @@ Supported CAPTCHA types:
 - `recaptcha`
 - `turnstile` (Cloudflare CAPTCHA)
 
-To trigger reCAPTCHA solving after a form submission, visit our [documentation](https://developers.oxylabs.io/products/agent-browser/captcha-handling#dynamic-manual-triggers).
+To trigger reCAPTCHA solving after a form submission, visit our [documentation](https://developers.oxylabs.io/products/agent-browser/captcha-handling?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877#dynamic-manual-triggers).
 
 _**Important:** Cloudflare `turnstile` CAPTCHAs require a different approach. You must initiate CAPTCHA detection before performing the action that triggers it, since `turnstile` must be intercepted before it appears on screen._
 
@@ -82,7 +82,7 @@ Available parameters:
 - `p_city` – selects a specific city in lowercase (e.g., `berlin`, `los_angeles`). Requires `p_cc` or `p_state` to also be specified.
 - `p_state` – selects a US state in lowercase (e.g., `texas`, `ohio`). If both `p_state` and `p_cc` are specified, `p_state` takes priority.
 
-If you want to learn more information about Agent Browsers geolocation targeting, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/geolocation-and-proxy-selection) on Agent Browsers geolocation targeting.
+If you want to learn more information about Agent Browsers geolocation targeting, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/geolocation-and-proxy-selection?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) on Agent Browsers geolocation targeting.
 
 ### Device Type
 Agent Browser can emulate different device types using the `p_device` parameter. This is useful for scraping responsive layouts, mobile-specific content, or device-dependent behavior such as different CAPTCHAs or UI elements.
@@ -112,7 +112,7 @@ The Session Inspection tool is a powerful debugging feature that uses VNC (Virtu
 - Verify proper execution of your automation workflows.
 - Troubleshoot unexpected behavior in real time.
 
-For more information, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/session-inspection-and-recording) about Session Inspection.
+For more information, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/session-inspection-and-recording?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) about Session Inspection.
 
 Some other features of Agent Browser include:
 - **Integrated residential proxies –** every session routes through Oxylabs' residential proxy network, eliminating the need for separate proxy management.
@@ -188,8 +188,8 @@ To keep your usage efficient and your costs predictable, follow the traffic opti
 ## Learn more
 For detailed configuration, advanced usage, and multi-language code examples, check these official pages:
 - [Get started with Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
-- [Agent Browser documentation](https://developers.oxylabs.io/products/agent-browser)
-- [Troubleshooting guide](https://developers.oxylabs.io/products/agent-browser/troubleshooting-guide)
+- [Agent Browser documentation](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [Troubleshooting guide](https://developers.oxylabs.io/products/agent-browser/troubleshooting-guide?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
 
 ## Contact us
 If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/). For enterprise-related inquiries, contact your dedicated account manager.
