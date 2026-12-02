@@ -190,4 +190,4 @@ For detailed configuration, advanced usage, and multi-language code examples, ch
 - [Troubleshooting guide](https://developers.oxylabs.io/products/agent-browser/troubleshooting-guide?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
 
 ## Contact us
-If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877). For enterprise-related inquiries, contact your dedicated account manager.
