@@ -164,8 +164,6 @@ Oxylabs offers three distinct scraping products, each designed for different use
 - **[Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) –** you have an existing scraping pipeline and need a drop-in proxy replacement that handles unblocking automatically.
 - **[Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) –** you need full browser control for JavaScript-heavy sites, complex interactions, AI-driven automation, or when you need to interact with dynamic page elements (clicks, form fills, scrolling).
 
-[![Oxylabs promo code](https://github.com/oxylabs/agent-browser/blob/main/Github%20repositories%20banner%20v1%402x.png)](https://oxylabs.io/web-api-early-access?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877)
-
 ## Common Use Cases 
 Agent Browser is the right choice when your task requires real browser interaction rather than simple HTTP requests. Common scenarios include:
 1. **JavaScript-heavy websites –** single-page applications (SPAs) and sites that load content dynamically via JavaScript require a real browser engine to render properly.
