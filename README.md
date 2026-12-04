@@ -1,9 +1,9 @@
 [![Agent Browser](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/159-agent-browser.png)](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877)
 
 <p align="left">
-  <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
-  <a href="https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
+  <a href="https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+  <a href="https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=agent-browser&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
@@ -38,7 +38,7 @@
 - [Learn More](#learn-more)
 - [Contact Us](#contact-us)
 
-Welcome to the official repository overview for Oxylabs' [Agent Browser](https://oxylabs.io/products/agent-browser). This guide provides a technical overview of how Agent Browser works, its key features, how to connect it to AI agents through Agent Skills, MCP, Stagehand and browser-use, some common use cases, and how to use it to optimize your web data infrastructure.
+Welcome to the official repository overview for Oxylabs' [Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877). This guide provides a technical overview of how Agent Browser works, its key features, how to connect it to AI agents through Agent Skills, MCP, Stagehand and browser-use, some common use cases, and how to use it to optimize your web data infrastructure.
 
 ## What is Agent Browser?
 
@@ -117,7 +117,7 @@ npx skills add https://github.com/oxylabs/agent-skills.git
 
 Add your Agent Browser credentials as environment variables (for example in a `.env` file): `OXY_AB_USERNAME` and `OXY_AB_PASSWORD`. Then ask your assistant to run a small task to verify the setup, for example: "Write and run a Playwright script in TypeScript that connects to Oxylabs Agent Browser with US geolocation, navigates to https://ip.oxylabs.io/location, and prints the title and IP."
 
-Read more in the [Agent Skills documentation](https://developers.oxylabs.io/ai-workflows/agent-skills).
+Read more in the [Agent Skills documentation](https://developers.oxylabs.io/ai-workflows/agent-skills?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 ### MCP Server
 
@@ -140,7 +140,7 @@ Sessions opened through the MCP server last up to 1 hour and count toward your c
 
 Migrating from `oxylabs-hb-mcp`? The earlier Playwright MCP-based setup in `oxylabs/oxylabs-hb-mcp` has been replaced by the Agent Browser MCP server above.
 
-Read more in the [MCP documentation](https://developers.oxylabs.io/ai-workflows/mcp).
+Read more in the [MCP documentation](https://developers.oxylabs.io/ai-workflows/mcp?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 ### Skills or MCP?
 
@@ -232,7 +232,7 @@ To watch a live session, open it from the dashboard at [hb.oxylabs.io/dashboard]
 - Close the browser when you finish so the session is freed and stops counting toward your concurrent session limit.
 - Both frameworks release often. Pin exact versions in production.
 
-See the [CDP Integration documentation](https://developers.oxylabs.io/products/agent-browser/cdp-integration) for the full examples.
+See the [CDP Integration documentation](https://developers.oxylabs.io/products/agent-browser/cdp-integration?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) for the full examples.
 
 ## Key Features
 
@@ -293,7 +293,7 @@ page.goto("https://example.com")
 page.wait_for_function("['open', 'failed'].includes(window.__pageStatus)", timeout=90000)
 ```
 
-Using the legacy `solve_captcha` parameter? It is being phased out in favor of `page_handler`, and its event names differ. See the [CAPTCHA Handling page](https://developers.oxylabs.io/products/agent-browser/captcha-handling) for the legacy reference and the [Page Handler page](https://developers.oxylabs.io/products/agent-browser/page-handler) for the current approach.
+Using the legacy `solve_captcha` parameter? It is being phased out in favor of `page_handler`, and its event names differ. See the [CAPTCHA Handling page](https://developers.oxylabs.io/products/agent-browser/captcha-handling?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) for the legacy reference and the [Page Handler page](https://developers.oxylabs.io/products/agent-browser/page-handler?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) for the current approach.
 
 ### Challenges After Page Load
 
@@ -321,7 +321,7 @@ wss://USER:PASS@hb.oxylabs.io?state=texas&city=houston
 wss://USER:PASS@hb.oxylabs.io?cc=US&proxy_resi_ses_id=unique_job_id_101&proxy_resi_ses_time=60
 ```
 
-To learn more about Agent Browser's geolocation targeting, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/geolocation-and-proxy-selection).
+To learn more about Agent Browser's geolocation targeting, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/geolocation-and-proxy-selection?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 ### Platform
 
@@ -360,7 +360,7 @@ Persistent profiles save cookies and `localStorage` under a named profile (`prof
 wss://USER:PASS@hb.oxylabs.io?profile_name=my_user_profile&proxy_resi_ses_id=ip_session_abc&proxy_resi_ses_time=120
 ```
 
-Manage and delete saved profiles in the dashboard at [hb.oxylabs.io/dashboard](https://hb.oxylabs.io/dashboard). To raise the limits, contact Oxylabs support. Read more in [Persistent Sessions & Profiles](https://developers.oxylabs.io/products/agent-browser/persistent-sessions-and-profiles).
+Manage and delete saved profiles in the dashboard at [hb.oxylabs.io/dashboard](https://hb.oxylabs.io/dashboard). To raise the limits, contact Oxylabs support. Read more in [Persistent Sessions & Profiles](https://developers.oxylabs.io/products/agent-browser/persistent-sessions-and-profiles?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 ### Session Inspection and Recording
 
@@ -373,7 +373,7 @@ When to use them:
 - Verify proper execution of your automation workflows.
 - Troubleshoot unexpected behavior in real time.
 
-For more information, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/session-inspection-and-recording).
+For more information, check out our [documentation](https://developers.oxylabs.io/products/agent-browser/session-inspection-and-recording?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877).
 
 Some other features of Agent Browser include:
 
@@ -409,7 +409,7 @@ Contact Oxylabs support to request higher limits.
 
 **Error codes**
 
-If a connection is rejected, a session closes unexpectedly, or a page request fails, see [Response Codes](https://developers.oxylabs.io/products/agent-browser/response-codes) for the cause and the fix.
+If a connection is rejected, a session closes unexpectedly, or a page request fails, see [Response Codes](https://developers.oxylabs.io/products/agent-browser/response-codes?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) for the cause and the fix.
 
 ## How to Optimize Agent Browser Traffic
 
@@ -442,8 +442,8 @@ Oxylabs offers three distinct scraping products, each designed for different use
 ### When to Choose Each
 
 - **[Web API](https://github.com/oxylabs/web-api)** – you want clean page content (Markdown, HTML or JSON) from a single REST call. Best for AI agents and data pipelines that don't need to interact with the page.
-- **[Web Unblocker](https://oxylabs.io/products/web-unblocker)** – you have an existing scraping pipeline and need a drop-in proxy replacement that manages access automatically.
-- **[Agent Browser](https://oxylabs.io/products/agent-browser)** – you need full browser control for JavaScript-heavy sites, complex interactions, AI-driven automation, or when you need to interact with dynamic page elements (clicks, form fills, scrolling).
+- **[Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)** – you have an existing scraping pipeline and need a drop-in proxy replacement that manages access automatically.
+- **[Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)** – you need full browser control for JavaScript-heavy sites, complex interactions, AI-driven automation, or when you need to interact with dynamic page elements (clicks, form fills, scrolling).
 
 ## Common Use Cases
 
@@ -462,7 +462,7 @@ Agent Browser is the right choice when your task requires real browser interacti
 
 Some target categories are restricted by default and require a short KYC process with your Dedicated Account Manager to unlock. They include, but are not limited to: entertainment and streaming, banking and other financial institutions, government websites, gaming, ticketing, mailing, ads, and third-party IP checkers (use `https://ip.oxylabs.io` instead). Requests to restricted targets return an `Invalid target` error and should not be retried.
 
-Success rates depend on the target, and no configuration guarantees access to every page. Use Agent Browser in line with applicable laws, the target websites' terms, and the Oxylabs terms of service. See [Restricted Targets](https://developers.oxylabs.io/products/agent-browser/restricted-targets) in the documentation.
+Success rates depend on the target, and no configuration guarantees access to every page. Use Agent Browser in line with applicable laws, the target websites' terms, and the Oxylabs terms of service. See [Restricted Targets](https://developers.oxylabs.io/products/agent-browser/restricted-targets?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) in the documentation.
 
 ## Fair Usage Policy
 
@@ -506,13 +506,13 @@ Yes. A browser agent is software that pairs an AI model with a web browser to na
 
 For detailed configuration, advanced usage, and multi-language code examples, check these official pages:
 
-- [Get started with Agent Browser](https://oxylabs.io/products/agent-browser)
-- [Agent Browser documentation](https://developers.oxylabs.io/products/agent-browser)
-- [Page Handler](https://developers.oxylabs.io/products/agent-browser/page-handler)
-- [CDP Integration (Stagehand and browser-use)](https://developers.oxylabs.io/products/agent-browser/cdp-integration)
-- [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills) and [MCP](https://developers.oxylabs.io/ai-workflows/mcp)
-- [Response Codes](https://developers.oxylabs.io/products/agent-browser/response-codes)
+- [Get started with Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [Agent Browser documentation](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [Page Handler](https://developers.oxylabs.io/products/agent-browser/page-handler?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [CDP Integration (Stagehand and browser-use)](https://developers.oxylabs.io/products/agent-browser/cdp-integration?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877) and [MCP](https://developers.oxylabs.io/ai-workflows/mcp?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
+- [Response Codes](https://developers.oxylabs.io/products/agent-browser/response-codes?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877)
 
 ## Contact Us
 
-If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at [support@oxylabs.io](mailto:support@oxylabs.io), or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=agent-browser&groupid=877). For enterprise-related inquiries, contact your dedicated account manager.
